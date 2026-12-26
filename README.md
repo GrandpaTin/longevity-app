@@ -4,7 +4,7 @@ A few good habits each day and a little training each week. Longevity makes a sh
 
 ## Get it on Android
 
-1. On your phone or tablet, tap **[Download Longevity](https://github.com/GrandpaTin/longevity-app/releases/latest/download/Longevity.apk)**.
+1. On your phone or tablet, tap **[Download Longevity](https://github.com/GrandpaTin/longevity-app/raw/main/android/Longevity-0.4.0.apk)**.
 2. Open the file when the download finishes. If Android asks, allow your browser to install apps, then go back.
 3. Tap **Install**. If Android warns that it does not know the app, that is because it does not come from the Play Store.
 
@@ -18,4 +18,4 @@ Your entries stay on your device. There is no account, no ads and no tracking. W
 
 Longevity gives general wellness information. It is not medical advice, and no clinician has reviewed how its health rules are combined. If you have a condition, are pregnant or are new to exercise, ask your clinician what is right for you. In an emergency, call your local emergency number.
 
-[What changed in each version](https://github.com/GrandpaTin/longevity-app/releases)
+[What changed in each version](CHANGES.md)

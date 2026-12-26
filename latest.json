@@ -1,0 +1,10 @@
+{
+  "version": "0.4.0",
+  "minSdk": 26,
+  "size": 1431061,
+  "sha256": "9897655358dcccc59326f3ee47bf73635aca3716ab40c799082c46af280a9c0d",
+  "notes": [
+    "Longevity can now update itself. When a new version is out, you see what is new and update with a tap.",
+    "Every update is checked before it is installed, and your entries are kept."
+  ]
+}
