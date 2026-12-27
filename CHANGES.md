@@ -1,5 +1,16 @@
 # What changed
 
+## 0.7.0
+
+- The evidence behind all 19 habits was checked again, and most now link to the original studies and guidelines.
+- Some ratings are more careful. Breaking up long sitting is now rated emerging. Calcium and protein are rated mixed, because trials do not fully back the advice.
+- The sleep advice now includes the shorter range for older adults.
+- Longevity also runs in the browser on computers, iPhones and iPads: grandpatin.github.io/longevity-app
+
+## 0.6.1
+
+- Longevity now runs in the browser too, on computers, iPhones and iPads, with the same sync.
+
 ## 0.6.0
 
 - Sync between your devices. Set it up under Settings, Sync, with your email and a password.

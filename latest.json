@@ -1,11 +1,12 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "minSdk": 26,
-  "size": 1506293,
-  "sha256": "20996005792e8c243a8a6b0c30dc1a433e220481190367def59dee95623915b3",
+  "size": 1507573,
+  "sha256": "d0fea0ed3de250ab341fd7b30ca78717eae8d28a3cc6d73af20b0f3cf0fc8d42",
   "notes": [
-    "Sync between your devices. Set it up under Settings, Sync, with your email and a password.",
-    "Everything still works offline. Changes are sent when you are online again.",
-    "Sync is your choice. Without it, nothing you enter leaves your device. You can also sync all but your health answers and readings."
+    "The evidence behind all 19 habits was checked again, and most now link to the original studies and guidelines.",
+    "Some ratings are more careful. Breaking up long sitting is now rated emerging. Calcium and protein are rated mixed, because trials do not fully back the advice.",
+    "The sleep advice now includes the shorter range for older adults.",
+    "Longevity also runs in the browser on computers, iPhones and iPads: grandpatin.github.io/longevity-app"
   ]
 }
