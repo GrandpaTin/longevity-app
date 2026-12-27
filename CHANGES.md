@@ -1,5 +1,11 @@
 # What changed
 
+## 0.7.1
+
+- The sources behind the advice for each health condition were checked again.
+- With insulin, low blood sugar can come for at least 24 hours after exercise, not 4 to 8. The advice now says so.
+- New advice for pregnancy, heart failure, stroke and arthritis.
+
 ## 0.7.0
 
 - The evidence behind all 19 habits was checked again, and most now link to the original studies and guidelines.

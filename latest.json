@@ -1,12 +1,11 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "minSdk": 26,
-  "size": 1507573,
-  "sha256": "d0fea0ed3de250ab341fd7b30ca78717eae8d28a3cc6d73af20b0f3cf0fc8d42",
+  "size": 1508153,
+  "sha256": "4b122fcbd91f6c43a0e632e7bbf0781d31c48b503951e49c7681803ff09754dc",
   "notes": [
-    "The evidence behind all 19 habits was checked again, and most now link to the original studies and guidelines.",
-    "Some ratings are more careful. Breaking up long sitting is now rated emerging. Calcium and protein are rated mixed, because trials do not fully back the advice.",
-    "The sleep advice now includes the shorter range for older adults.",
-    "Longevity also runs in the browser on computers, iPhones and iPads: grandpatin.github.io/longevity-app"
+    "The sources behind the advice for each health condition were checked again.",
+    "With insulin, low blood sugar can come for at least 24 hours after exercise, not 4 to 8. The advice now says so.",
+    "New advice for pregnancy, heart failure, stroke and arthritis."
   ]
 }
