@@ -1,5 +1,12 @@
 # What changed
 
+## 0.8.0
+
+- New on Android: reminders for any habit. Open a habit on your list and choose up to three times a day.
+- New on Android: a home screen widget. See today’s list and check things off without opening the app. Add it from Settings.
+- New in History: What’s working for you. It looks for links between your habits and your sleep, steps and blood pressure. These are hints, not proof.
+- New in Readings: a one-page summary of your habits, exercise and readings to show, print or save as a PDF for an appointment.
+
 ## 0.7.3
 
 - New: a posture check. On Android it can remind you 3 times a day, every 2 hours or every hour, even with the app closed.

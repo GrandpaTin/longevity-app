@@ -4,7 +4,7 @@ A few good habits each day and a little training each week. Longevity makes a sh
 
 ## Get it on Android
 
-1. On your phone or tablet, tap **[Download Longevity](https://github.com/GrandpaTin/longevity-app/raw/main/android/Longevity-0.7.3.apk)**.
+1. On your phone or tablet, tap **[Download Longevity](https://github.com/GrandpaTin/longevity-app/raw/main/android/Longevity-0.8.0.apk)**.
 2. Open the file when the download finishes. If Android asks, allow your browser to install apps, then go back.
 3. Tap **Install**. If Android warns that it does not know the app, that is because it does not come from the Play Store.
 

@@ -1,11 +1,12 @@
 {
-  "version": "0.7.3",
+  "version": "0.8.0",
   "minSdk": 26,
-  "size": 1545941,
-  "sha256": "460593f73b187c38479eec3edec65ea77f11d480da82d1feab71e0d3cfd74ed2",
+  "size": 1569722,
+  "sha256": "3cf456390337516723fac079b1c75548ce4eef103100de32298c6cc015500995",
   "notes": [
-    "New: a posture check. On Android it can remind you 3 times a day, every 2 hours or every hour, even with the app closed.",
-    "Six more habits to choose from: time in nature, beans or lentils, no sugary drinks, getting up from the floor, a warm shower before bed, and writing tomorrow’s to-do list.",
-    "Good habits that are easy to miss are now sorted into groups. Nothing is added to your list until you tap it."
+    "New on Android: reminders for any habit. Open a habit on your list and choose up to three times a day.",
+    "New on Android: a home screen widget. See today’s list and check things off without opening the app. Add it from Settings.",
+    "New in History: What’s working for you. It looks for links between your habits and your sleep, steps and blood pressure. These are hints, not proof.",
+    "New in Readings: a one-page summary of your habits, exercise and readings to show, print or save as a PDF for an appointment."
   ]
 }
