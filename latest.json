@@ -1,11 +1,11 @@
 {
-  "version": "0.9.1",
+  "version": "0.10.0",
   "minSdk": 26,
-  "size": 1583034,
-  "sha256": "d5f57c8c8cede19196468fe6d54514b077e6d505deb46781691247598669743a",
+  "size": 1585610,
+  "sha256": "bb15add66630de96e9aa5353e1d5a5aaf769e12de950985da47465211d98aaba",
   "notes": [
-    "Fixed: after erasing everything, an old habit reminder could keep ringing, and signing in for another person could keep the last person's reminders.",
-    "Fixed: the appointment summary now prints at the right size when you use large text.",
-    "History opens faster, and a connection problem no longer hides the password box for private sync."
+    "New: your month at a glance. See what you kept up, what grew and one thing to try next. Open it from History, or from Today when a new month starts.",
+    "Setting up is shorter: one screen less, and weight is only asked when it sets a target. All health questions are still there.",
+    "Faster: tapping is quicker when you have years of entries."
   ]
 }

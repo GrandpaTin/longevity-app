@@ -1,5 +1,11 @@
 # What changed
 
+## 0.10.0
+
+- New: your month at a glance. See what you kept up, what grew and one thing to try next. Open it from History, or from Today when a new month starts.
+- Setting up is shorter: one screen less, and weight is only asked when it sets a target. All health questions are still there.
+- Faster: tapping is quicker when you have years of entries.
+
 ## 0.9.1
 
 - Fixed: after erasing everything, an old habit reminder could keep ringing, and signing in for another person could keep the last person's reminders.
