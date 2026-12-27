@@ -1,5 +1,11 @@
 # What changed
 
+## 0.9.1
+
+- Fixed: after erasing everything, an old habit reminder could keep ringing, and signing in for another person could keep the last person's reminders.
+- Fixed: the appointment summary now prints at the right size when you use large text.
+- History opens faster, and a connection problem no longer hides the password box for private sync.
+
 ## 0.9.0
 
 - New on Android 14 and newer: automatic steps and sleep. Longevity can fill in Walk and Sleep from what your phone or watch counts. Turn it on in Settings. Numbers you type yourself always stay.

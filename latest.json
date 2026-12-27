@@ -1,10 +1,11 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "minSdk": 26,
-  "size": 1582826,
-  "sha256": "1c2a956765fd51bc0b794e19836c59456f4ba90950c70b5258c2076f83d525fe",
+  "size": 1583034,
+  "sha256": "d5f57c8c8cede19196468fe6d54514b077e6d505deb46781691247598669743a",
   "notes": [
-    "New on Android 14 and newer: automatic steps and sleep. Longevity can fill in Walk and Sleep from what your phone or watch counts. Turn it on in Settings. Numbers you type yourself always stay.",
-    "New: private sync. Your entries are locked on your device before they are sent, so nobody else can read them. Update all your devices first, then turn it on in Settings, under Sync."
+    "Fixed: after erasing everything, an old habit reminder could keep ringing, and signing in for another person could keep the last person's reminders.",
+    "Fixed: the appointment summary now prints at the right size when you use large text.",
+    "History opens faster, and a connection problem no longer hides the password box for private sync."
   ]
 }
