@@ -1,5 +1,11 @@
 # What changed
 
+## 0.7.3
+
+- New: a posture check. On Android it can remind you 3 times a day, every 2 hours or every hour, even with the app closed.
+- Six more habits to choose from: time in nature, beans or lentils, no sugary drinks, getting up from the floor, a warm shower before bed, and writing tomorrow’s to-do list.
+- Good habits that are easy to miss are now sorted into groups. Nothing is added to your list until you tap it.
+
 ## 0.7.2
 
 - Daylight is now on your daily list. Take it off in one tap if you do not want it.
