@@ -1,11 +1,11 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "minSdk": 26,
-  "size": 1508153,
-  "sha256": "4b122fcbd91f6c43a0e632e7bbf0781d31c48b503951e49c7681803ff09754dc",
+  "size": 1512329,
+  "sha256": "dc7d226e6d17c038fb9a7d38fdaa1453f82abc93d8cd8bb2bb67c6d5e193b235",
   "notes": [
-    "The sources behind the advice for each health condition were checked again.",
-    "With insulin, low blood sugar can come for at least 24 hours after exercise, not 4 to 8. The advice now says so.",
-    "New advice for pregnancy, heart failure, stroke and arthritis."
+    "Daylight is now on your daily list. Take it off in one tap if you do not want it.",
+    "Ten more good habits that are easy to miss, such as slow breathing, a walk after a meal, taking the stairs fast, protecting your hearing and helping someone. Find them at the bottom of Today and add the ones you like.",
+    "Each one shows what the research found and what it did not, and follows your health answers."
   ]
 }

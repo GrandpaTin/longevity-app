@@ -1,5 +1,11 @@
 # What changed
 
+## 0.7.2
+
+- Daylight is now on your daily list. Take it off in one tap if you do not want it.
+- Ten more good habits that are easy to miss, such as slow breathing, a walk after a meal, taking the stairs fast, protecting your hearing and helping someone. Find them at the bottom of Today and add the ones you like.
+- Each one shows what the research found and what it did not, and follows your health answers.
+
 ## 0.7.1
 
 - The sources behind the advice for each health condition were checked again.
