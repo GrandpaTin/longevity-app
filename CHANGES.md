@@ -1,5 +1,11 @@
 # What changed
 
+## 0.6.0
+
+- Sync between your devices. Set it up under Settings, Sync, with your email and a password.
+- Everything still works offline. Changes are sent when you are online again.
+- Sync is your choice. Without it, nothing you enter leaves your device. You can also sync all but your health answers and readings.
+
 ## 0.5.0
 
 - A new look. The sky at the top follows the time of day, and every habit you check off plants a tree on the hill.

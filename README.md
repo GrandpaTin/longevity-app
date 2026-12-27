@@ -4,7 +4,7 @@ A few good habits each day and a little training each week. Longevity makes a sh
 
 ## Get it on Android
 
-1. On your phone or tablet, tap **[Download Longevity](https://github.com/GrandpaTin/longevity-app/raw/main/android/Longevity-0.5.0.apk)**.
+1. On your phone or tablet, tap **[Download Longevity](https://github.com/GrandpaTin/longevity-app/raw/main/android/Longevity-0.6.0.apk)**.
 2. Open the file when the download finishes. If Android asks, allow your browser to install apps, then go back.
 3. Tap **Install**. If Android warns that it does not know the app, that is because it does not come from the Play Store.
 
@@ -12,7 +12,9 @@ Needs Android 8 or newer. After that, Longevity tells you when a new version is 
 
 ## Your privacy
 
-Your entries stay on your device. There is no account, no ads and no tracking. When you are online, the app only looks here for a new version.
+Your entries stay on your device unless you turn on sync. There are no ads and no tracking. Without sync there is no account, and when you are online the app only looks here for a new version.
+
+With sync, your entries are also stored in Google Firebase under your account, so your other devices can get them. Other people who use Longevity cannot see them, but the person who runs Longevity could open them. You can keep your health answers and readings off sync, and delete the online copy at any time in Settings.
 
 ## Please note
 

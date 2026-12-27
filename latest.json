@@ -1,13 +1,11 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "minSdk": 26,
-  "size": 1435321,
-  "sha256": "3a42017b9978b72b0f49ebe57d88866b7a9f01787b1fc640ff958a8b68ffb225",
+  "size": 1506293,
+  "sha256": "20996005792e8c243a8a6b0c30dc1a433e220481190367def59dee95623915b3",
   "notes": [
-    "A new look. The sky at the top follows the time of day, and every habit you check off plants a tree on the hill.",
-    "Health, Fitness, Nutrition and Sleep each have their own color and show how many you have done.",
-    "Your lists open faster, also after years of entries.",
-    "On a new phone you can restore a backup from the first screen.",
-    "An amount you typed is kept when you close its window, and larger text no longer breaks the tabs."
+    "Sync between your devices. Set it up under Settings, Sync, with your email and a password.",
+    "Everything still works offline. Changes are sent when you are online again.",
+    "Sync is your choice. Without it, nothing you enter leaves your device. You can also sync all but your health answers and readings."
   ]
 }
