@@ -1,5 +1,10 @@
 # What changed
 
+## 0.9.0
+
+- New on Android 14 and newer: automatic steps and sleep. Longevity can fill in Walk and Sleep from what your phone or watch counts. Turn it on in Settings. Numbers you type yourself always stay.
+- New: private sync. Your entries are locked on your device before they are sent, so nobody else can read them. Update all your devices first, then turn it on in Settings, under Sync.
+
 ## 0.8.0
 
 - New on Android: reminders for any habit. Open a habit on your list and choose up to three times a day.

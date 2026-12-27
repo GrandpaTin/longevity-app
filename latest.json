@@ -1,12 +1,10 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "minSdk": 26,
-  "size": 1569722,
-  "sha256": "3cf456390337516723fac079b1c75548ce4eef103100de32298c6cc015500995",
+  "size": 1582826,
+  "sha256": "1c2a956765fd51bc0b794e19836c59456f4ba90950c70b5258c2076f83d525fe",
   "notes": [
-    "New on Android: reminders for any habit. Open a habit on your list and choose up to three times a day.",
-    "New on Android: a home screen widget. See today’s list and check things off without opening the app. Add it from Settings.",
-    "New in History: What’s working for you. It looks for links between your habits and your sleep, steps and blood pressure. These are hints, not proof.",
-    "New in Readings: a one-page summary of your habits, exercise and readings to show, print or save as a PDF for an appointment."
+    "New on Android 14 and newer: automatic steps and sleep. Longevity can fill in Walk and Sleep from what your phone or watch counts. Turn it on in Settings. Numbers you type yourself always stay.",
+    "New: private sync. Your entries are locked on your device before they are sent, so nobody else can read them. Update all your devices first, then turn it on in Settings, under Sync."
   ]
 }
