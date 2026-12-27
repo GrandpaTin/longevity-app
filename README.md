@@ -10,6 +10,15 @@ A few good habits each day and a little training each week. Longevity makes a sh
 
 Needs Android 8 or newer. After that, Longevity tells you when a new version is out, and you update with a tap. Your entries are kept.
 
+## Use it on iPhone, iPad or a computer
+
+Open **[Longevity on the web](https://grandpatin.github.io/longevity-app/)**. It works without a connection after the first visit.
+
+- **iPhone and iPad:** open it in Safari, tap **Share** (on newer iPhones, tap the three dots first), then **Add to Home Screen**. Open Longevity from your Home Screen and set it up there.
+- **Computer:** use it in the browser, or choose **Install** if your browser offers it.
+
+To see the same entries on several devices, turn on sync in Settings.
+
 ## Your privacy
 
 Your entries stay on your device unless you turn on sync. There are no ads and no tracking. Without sync there is no account, and when you are online the app only looks here for a new version.
