@@ -1,10 +1,13 @@
 {
-  "version": "0.4.1",
+  "version": "0.5.0",
   "minSdk": 26,
-  "size": 1432209,
-  "sha256": "fb04c7c7e033fa0cedf399d0bfe803d9666f75af0e804c63d688bb8b804f6d5b",
+  "size": 1435321,
+  "sha256": "3a42017b9978b72b0f49ebe57d88866b7a9f01787b1fc640ff958a8b68ffb225",
   "notes": [
-    "The tabs no longer sit under a tablet's taskbar or a phone's navigation buttons. Longevity measures them on each device and makes room, also when you turn it.",
-    "The top of each screen stays clear of the clock and battery."
+    "A new look. The sky at the top follows the time of day, and every habit you check off plants a tree on the hill.",
+    "Health, Fitness, Nutrition and Sleep each have their own color and show how many you have done.",
+    "Your lists open faster, also after years of entries.",
+    "On a new phone you can restore a backup from the first screen.",
+    "An amount you typed is kept when you close its window, and larger text no longer breaks the tabs."
   ]
 }

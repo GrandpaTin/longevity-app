@@ -1,5 +1,13 @@
 # What changed
 
+## 0.5.0
+
+- A new look. The sky at the top follows the time of day, and every habit you check off plants a tree on the hill.
+- Health, Fitness, Nutrition and Sleep each have their own color and show how many you have done.
+- Your lists open faster, also after years of entries.
+- On a new phone you can restore a backup from the first screen.
+- An amount you typed is kept when you close its window, and larger text no longer breaks the tabs.
+
 ## 0.4.1
 
 - The tabs no longer sit under a tablet's taskbar or a phone's navigation buttons. Longevity measures them on each device and makes room, also when you turn it.
