@@ -2,6 +2,10 @@
 
 A few good habits each day and a little training each week. Longevity makes a short daily list that fits your age, goals and health, and it works without a connection.
 
+**[Open Longevity on the web](https://grandpatin.github.io/longevity-app/)**
+
+The 0.11.0 web update adds a daily focus, a minimum day for lighter schedules, a weekly training planner and a progress dashboard. You can preview backups before restoring them.
+
 ## Get it on Android
 
 1. On your phone or tablet, tap **[Download Longevity](https://github.com/GrandpaTin/longevity-app/raw/main/android/Longevity-0.10.0.apk)**.
