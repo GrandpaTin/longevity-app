@@ -1,5 +1,25 @@
 # What changed
 
+## 0.11.2
+
+- Typed a reading wrong? You can now correct it, right after saving or later from Readings. Its warning follows the corrected number.
+- Setting up ends with a shorter page. Habits to ask your clinician about are one line each, and open to say why.
+- Setup now says plainly that your health answers stay on this device unless you turn on sync.
+
+## 0.11.1
+
+- Your daily list is back on the first screen of Today. Training, your week and suggestions now come below it.
+- Settings is shorter: goals, suggestions and units fold away and still show what you chose. In History, your numbers come first.
+- You can log today’s session straight from Week, which now also reminds you to check your blood sugar first if your health answers call for it.
+- Fixed: two cards could disagree about the same habit, and the weekly recap could ask for a strength day you had already done.
+
+## 0.11.0
+
+- Focus for today suggests one thing to do next. Choose a minimum day when you want a shorter list of priorities.
+- See your training week and explore up to a year of progress in History. Habit details now explain the evidence behind each suggestion.
+- Preview a backup before restoring it. Health Connect can pick up corrected steps and sleep, and the Android widget can hide private details.
+- Exercise suggestions now follow the same safety checks across the app. You can mark a habit as skipped to keep it separate from a blank day.
+
 ## 0.10.0
 
 - New: your month at a glance. See what you kept up, what grew and one thing to try next. Open it from History, or from Today when a new month starts.

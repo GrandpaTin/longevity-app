@@ -1,11 +1,11 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.2",
   "minSdk": 26,
-  "size": 1585610,
-  "sha256": "bb15add66630de96e9aa5353e1d5a5aaf769e12de950985da47465211d98aaba",
+  "size": 1677597,
+  "sha256": "f333be3d9aaba8b69a3a25db395a61cf4321e27cf6ad9999f90b1c596729e556",
   "notes": [
-    "New: your month at a glance. See what you kept up, what grew and one thing to try next. Open it from History, or from Today when a new month starts.",
-    "Setting up is shorter: one screen less, and weight is only asked when it sets a target. All health questions are still there.",
-    "Faster: tapping is quicker when you have years of entries."
+    "Typed a reading wrong? You can now correct it, right after saving or later from Readings. Its warning follows the corrected number.",
+    "Setting up ends with a shorter page. Habits to ask your clinician about are one line each, and open to say why.",
+    "Setup now says plainly that your health answers stay on this device unless you turn on sync."
   ]
 }
