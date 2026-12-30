@@ -1,5 +1,17 @@
 # What changed
 
+## 0.12.0
+
+- A new look on every screen, with clearer icons, calmer colors and more room. Tablets and computers get layouts of their own.
+- Week lets you move a session to another day, keep a day free, log it with one tap, and correct the day of a past workout.
+- Each habit shows its last 14 days, and History has your last half year at a glance.
+- Past weeks keep the goals you had then. Two devices no longer undo each other’s changes.
+- You can lock a backup with a password. If you forget it, nobody can open that backup.
+- Automatic steps and sleep are steadier on Android, and you can go back to the automatic number after typing your own.
+- Suggestions fit your days better: Today leaves alone what you already keep up, starts gently after a break, and agrees with Week and History. You can type numbers right in the list.
+- History shows every day of one habit, your personal bests, what is behind a change, and the rhythm of your weeks.
+- Some health advice is more careful, such as asking first about potassium salt with high blood pressure. The medicine question names more medicines, so please check your health answers in Settings.
+
 ## 0.11.3
 
 - After an update, Today tells you what changed, including versions you skipped. Settings keeps the latest notes under About.
