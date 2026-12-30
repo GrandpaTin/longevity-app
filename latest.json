@@ -1,11 +1,11 @@
 {
-  "version": "0.11.2",
+  "version": "0.11.3",
   "minSdk": 26,
-  "size": 1677597,
-  "sha256": "f333be3d9aaba8b69a3a25db395a61cf4321e27cf6ad9999f90b1c596729e556",
+  "size": 1681693,
+  "sha256": "4bba4f0fee334921a2e2a57db98f69915e2342285f038eeaf0d96cccc410695e",
   "notes": [
-    "Typed a reading wrong? You can now correct it, right after saving or later from Readings. Its warning follows the corrected number.",
-    "Setting up ends with a shorter page. Habits to ask your clinician about are one line each, and open to say why.",
-    "Setup now says plainly that your health answers stay on this device unless you turn on sync."
+    "After an update, Today tells you what changed, including versions you skipped. Settings keeps the latest notes under About.",
+    "A habit’s own page now starts with what it is for, and you can mark it as done right there.",
+    "On Android, Settings is shorter: automatic steps and the home screen widget fold away."
   ]
 }

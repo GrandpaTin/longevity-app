@@ -1,5 +1,11 @@
 # What changed
 
+## 0.11.3
+
+- After an update, Today tells you what changed, including versions you skipped. Settings keeps the latest notes under About.
+- A habit’s own page now starts with what it is for, and you can mark it as done right there.
+- On Android, Settings is shorter: automatic steps and the home screen widget fold away.
+
 ## 0.11.2
 
 - Typed a reading wrong? You can now correct it, right after saving or later from Readings. Its warning follows the corrected number.
